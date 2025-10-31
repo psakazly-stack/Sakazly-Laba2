@@ -4,7 +4,7 @@
 using namespace std;
 
 int main() {
-    cout << "Hello World\n";
+    cout << "Sakazly Pavlo\n";
     cout << "Input: ";
     string data;
     getline(cin, data);
